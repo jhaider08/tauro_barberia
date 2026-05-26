@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Tauros Barbería",
+    "slug": "tauros-barberia",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "sdkVersion": "52.0.0",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#1A1A2E"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.tauros.barberia"
+    },
+    "web": {
+      "build": {
+        "babel": {
+          "cacheDirectory": false
+        }
+      }
+    }
+  }
+}
